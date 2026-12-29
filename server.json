@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/text-humanizer",
+  "description": "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы. Отчёт: что и почему изменено, токены до/после. Cleans text of AI tics (RU/EN): empty openers, bureaucracy, emoji, dead labels. Reports what changed and why, token count before/after.",
+  "version": "0.1.0",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp",
+  "title": "Text Humanizer — чистка текста от AI-примет",
+  "repository": {
+    "url": "https://github.com/Stason1985/text-humanizer",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "text-humanizer-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp"
+    }
+  ]
+}

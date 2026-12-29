@@ -1,0 +1,22 @@
+# Ключи и секреты — никогда в репозиторий
+*.key
+*.pem
+*.env
+.env.*
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Локальное
+.DS_Store
+*.log
+.st/

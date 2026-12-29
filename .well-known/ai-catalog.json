@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "name": "text-humanizer",
+  "description": "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы. Отчёт: что и почему изменено, токены до/после. Cleans text of AI tics (RU/EN): empty openers, bureaucracy, emoji, dead labels. Reports what changed and why, token count before/after.",
+  "servers": [
+    {
+      "name": "io.github.Stason1985/text-humanizer",
+      "description": "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы. Отчёт: что и почему изменено, токены до/после. Cleans text of AI tics (RU/EN): empty openers, bureaucracy, emoji, dead labels. Reports what changed and why, token count before/after.",
+      "version": "0.1.0",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "text-humanizer-spru",
+          "version": "0.1.0"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp"
+        }
+      ]
+    }
+  ]
+}

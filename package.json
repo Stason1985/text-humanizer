@@ -1,0 +1,44 @@
+{
+  "name": "text-humanizer-spru",
+  "version": "0.1.0",
+  "description": "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы. Отчёт: что и почему изменено, токены до/после. Cleans text of AI tics (RU/EN): empty openers, bureaucracy, emoji, dead labels. Reports what changed and why, token count before/after.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "text humanizer",
+    "ai text",
+    "cleanup",
+    "редактура",
+    "текст",
+    "humanize",
+    "style",
+    "mcp",
+    "agent-skills",
+    "claude-code",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/text-humanizer/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/text-humanizer.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "text-humanizer-spru": "skills/text-humanizer/scripts/text_humanizer.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/text-humanizer"
+}

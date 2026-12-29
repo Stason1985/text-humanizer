@@ -1,0 +1,23 @@
+{
+  "name": "text-humanizer",
+  "version": "0.1.0",
+  "description": "Чистит текст от AI-примет (RU/EN): пустые вводные, канцелярит, эмодзи, мёртвые лейблы. Отчёт: что и почему изменено, токены до/после. Cleans text of AI tics (RU/EN): empty openers, bureaucracy, emoji, dead labels. Reports what changed and why, token count before/after.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/text-humanizer",
+  "license": "MIT",
+  "keywords": [
+    "text humanizer",
+    "ai text",
+    "cleanup",
+    "редактура",
+    "текст",
+    "humanize",
+    "style"
+  ],
+  "skills": [
+    "./skills/text-humanizer"
+  ]
+}
